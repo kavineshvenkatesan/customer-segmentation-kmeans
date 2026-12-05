@@ -1,0 +1,5 @@
+Cluster,Segment,Customers,Avg_Age,Avg_Income_k,Avg_Spending_Score,Share_%,Female_%,Suggested_Action
+0,"Low income, Low spending, Older",65,54.0,47.7,40.0,32.5,56.9,Use low-cost awareness campaigns and avoid heavy discounting.
+1,"High income, High spending, Younger",40,32.9,86.1,81.5,20.0,55.0,Reward with a loyalty / VIP programme and early access to new products.
+2,"Low income, High spending, Younger",57,25.4,40.0,60.3,28.5,59.6,Keep engaged with budget-friendly bundles and loyalty points.
+3,"High income, Low spending, Mid-age",38,39.4,86.5,19.6,19.0,50.0,Re-engage with personalised premium offers - high budget but low spending.
