@@ -93,11 +93,12 @@ The code prints the Elbow and Silhouette suggestions. If they disagree, review b
 
 | Metric | Value |
 |---|---|
-| Customers analysed | TODO |
-| Number of clusters (K) | TODO |
-| Method used to choose K | TODO (Elbow Method, validated with Silhouette Score) |
-| Silhouette Score | TODO |
-| Davies-Bouldin Index | TODO |
+| Customers analysed | 200 |
+| Number of clusters (K) | 4 |
+| Method used to choose K | Elbow Method (K = 4); the Silhouette Score peaked at K = 6, so both were compared |
+| Silhouette Score | 0.404 |
+| Davies-Bouldin Index | 0.931 |
+| Calinski-Harabasz Score | 125.7 |
 
 **Choosing K**
 
@@ -109,18 +110,27 @@ The code prints the Elbow and Silhouette suggestions. If they disagree, review b
 
 | Segment | Customers | Avg. Age | Avg. Income (k$) | Avg. Spending Score |
 |---|---|---|---|---|
-| TODO | TODO | TODO | TODO | TODO |
+| High income, high spending, younger | 40 | 20.0% | 32.9 | 86.1 | 81.5 |
+| Low income, high spending, younger | 57 | 28.5% | 25.4 | 40.0 | 60.3 |
+| High income, low spending, mid-age | 38 | 19.0% | 39.4 | 86.5 | 19.6 |
+| Lower-income, lower-spending, older | 65 | 32.5% | 54.0 | 47.7 | 40.0 |
+
+**Key findings**
+
+- Two segments have almost the same average income (about 86k) but very different spending (81.5 vs 19.6), and together they make up 39% of customers.
+- The largest segment (32.5%) is older customers (average age 54) with lower income and lower spending.
+- Younger customers with lower income still spend above average (60.3), making up 28.5% of customers.
 
 *(Copy the segment table from `outputs/results_summary.md` and rename segments if you find better names.)*
 
 ## Business Recommendations
 
-> **TODO:** write one line per segment based on your own results. Example format:
->
-> - **High income, high spending:** reward with a loyalty programme and early access to new products.
-> - **High income, low spending:** re-engage with personalised premium offers.
-> - **Low income, high spending:** keep engaged with budget-friendly bundles and loyalty points.
-> - **Low income, low spending:** low-cost awareness campaigns; avoid heavy discounting.
+- **High income, high spending, younger (20%):** reward with a loyalty / VIP programme and early access to new products.
+- **Low income, high spending, younger (28.5%):** keep them engaged with budget-friendly bundles and loyalty points.
+- **High income, low spending, mid-age (19%):** the biggest growth opportunity; re-engage with personalised premium offers.
+- **Lower-income, lower-spending, older (32.5%):** use low-cost awareness campaigns and avoid heavy discounting.
+
+- The Elbow Method and Silhouette Score suggested different values of K (4 and 6), so a different K could separate customers further. Compare K = 4, 5 and 6 as a next step.
 
 ## Limitations and Future Work
 
